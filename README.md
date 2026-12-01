@@ -12,15 +12,19 @@
 
 ### 👋 About me
 
-I'm a data engineer at [Integra IT](https://www.integrait.co) in Bogotá with a backend background. My work there includes our AWS data platform (Glue, PySpark, Redshift), which gives the BI team the data to report on a clinical trial management product with clients in several countries. I also act as the link between analytics/BI and development.
+I'm a data engineer at [Integra IT](https://www.integrait.co) in Bogotá, and I came to data from backend work. Most of my time goes into our AWS data platform (Glue, PySpark, Redshift), which gives the BI team the data to report on a clinical trial management product with clients in several countries. I also work between the analytics/BI team and the developers, reviewing product APIs and data models so new features show up correctly in reporting.
 
-- 🏗️ I designed the Redshift warehouse the BI team reports from: roughly 100 tables from 17 Odoo databases (12 clients) in one model, with a similar number of views for BI.
-- 🔄 I built the Glue/PySpark ETL framework that loads it: config-driven, so a new client needs no new code, with regression snapshot tests before each deploy.
-- 🚚 I took the tooling that moves clients from Odoo 13/16 to 18 from proof of concept to production, with idempotent reruns. It has moved more than 10M records across about 200 tables so far.
-- ⚙️ On the backend side: TypeScript APIs and services (tRPC, Node.js, Next.js, DynamoDB).
-- 🎓 Currently doing the Machine Learning and Data Science (MLDS) postgraduate diploma at Universidad Nacional de Colombia.
+I designed the Redshift warehouse the BI team reports from. It brings roughly 100 tables from 17 Odoo databases (12 clients) into one model, with about as many views on top. The Glue/PySpark framework that loads it is config-driven, so a new client needs no new code, and regression snapshot tests check the output before each deploy.
+
+I also took the tooling that moves clients from Odoo 13/16 to 18 from a proof of concept to production use. Reruns are idempotent, and it has moved more than 10M records across about 200 tables so far.
+
+My backend work is in TypeScript: APIs and services with tRPC, Node.js, Next.js and DynamoDB. Right now I'm also doing the Machine Learning and Data Science (MLDS) postgraduate diploma at Universidad Nacional de Colombia.
 
 My work code is private, so the repos here are mostly university and side projects.
+
+### 📂 Projects
+
+**[AIMS](https://github.com/SGman98/AIMS)**: an academic information system built by a team of six for the Software Architecture course at Universidad Nacional. It runs as seven microservices, six of them with their own database (MySQL, PostgreSQL or MongoDB), behind a GraphQL API gateway, with RabbitMQ for messaging and Nginx proxies with TLS in front, all wired together with Docker Compose. I set up the overall composition and built the [API gateway](https://github.com/SGman98/aims_api_gateway) (TypeScript, Apollo Server), the [grading service](https://github.com/SGman98/aims_grading_ms) (Rust, Rocket, MongoDB) and the [mobile app](https://github.com/SGman98/aims_mobile_app) (Flutter).
 
 ### 🛠️ Tech stack
 
@@ -46,7 +50,6 @@ My work code is private, so the repos here are mostly university and side projec
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=databricks&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -70,10 +73,10 @@ My work code is private, so the repos here are mostly university and side projec
 
 ### 📜 Certifications
 
-- **Good Clinical Practice** — NIDA Clinical Trials Network (2024)
-- **AWS Academy Graduate** — Introduction to Cloud (2023) · [badge](https://www.credly.com/badges/013a0cbc-f3f2-4b49-855a-e7672a40267e)
-- **Python for Everybody** — University of Michigan (2021) · [verify](https://coursera.org/verify/specialization/Q8QW7AX4A9X8)
-- **Algorithmic Toolbox** — UC San Diego (2021) · [verify](https://coursera.org/verify/MUCM36M4NM9B)
+- **Good Clinical Practice** · NIDA Clinical Trials Network (2024)
+- **AWS Academy Graduate: Introduction to Cloud** · AWS Academy (2023) · [badge](https://www.credly.com/badges/013a0cbc-f3f2-4b49-855a-e7672a40267e)
+- **Python for Everybody** · University of Michigan (2021) · [verify](https://coursera.org/verify/specialization/Q8QW7AX4A9X8)
+- **Algorithmic Toolbox** · UC San Diego (2021) · [verify](https://coursera.org/verify/MUCM36M4NM9B)
 
 All files and verification links: [certificates](./certificates)
 
@@ -86,4 +89,4 @@ All files and verification links: [certificates](./certificates)
 
 ---
 
-<p align="center"><i>Open to conversations about data engineering, cloud architecture and ML — feel free to reach out on <a href="https://www.linkedin.com/in/sebastiangarnica">LinkedIn</a>.</i></p>
+<p align="center"><i>I'm happy to talk about data engineering, cloud architecture or ML. The easiest way to reach me is <a href="https://www.linkedin.com/in/sebastiangarnica">LinkedIn</a>.</i></p>
