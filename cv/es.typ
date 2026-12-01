@@ -36,7 +36,7 @@
   )
 ]
 
-#role("Ingeniero de Desarrollo", "01/2024 – 08/2025 (medio tiempo desde 03/2025)")[
+#role("Ingeniero de Software", "01/2024 – 08/2025 (medio tiempo desde 03/2025)")[
   #bullets(
     item("backend")[Me encargué del backend de TrialPal Movi, la reescritura multi-tenant de nuestra plataforma de monitoreo y reportes de estudios clínicos (Next.js, tRPC, DynamoDB). El tiempo de respuesta promedio bajó un 78~% (5 s a 1,1 s).],
     item("backend")[Construí con el equipo los controles de FDA 21 CFR Part 11: auditoría con versionado y hashing, firmas electrónicas validadas y registros inmutables con escrituras condicionales en DynamoDB.],
@@ -54,7 +54,7 @@
 ]
 
 #section("Educación")
-#entry("Diplomado en Machine Learning and Data Science (MLDS)", "Universidad Nacional de Colombia", "08/2026 – 12/2026")
+#entry("Diplomado en Machine Learning and Data Science (MLDS)", "Universidad Nacional de Colombia", "08/2026 – 12/2026 (en curso)")
 #entry("Ingeniería de Sistemas y Computación", "Universidad Nacional de Colombia", "2017 – 2023")
 
 #section("Habilidades")
