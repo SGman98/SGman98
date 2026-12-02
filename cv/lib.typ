@@ -67,6 +67,9 @@
   )
   v(4pt)
   body
+  context if counter(page).final().first() > 1 {
+    panic("the CV runs past one page")
+  }
 }
 
 #let contact-item(icon, content) = box[#icon(fill: accent) #h(1pt) #content]
