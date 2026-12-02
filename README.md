@@ -1,5 +1,6 @@
 <h1 align="center">Sebastian Garnica</h1>
 <p align="center"><b>Data & Backend Engineer</b> · Bogotá, Colombia 🇨🇴</p>
+<p align="center">UTC-5, full overlap with US Eastern/Central hours · Open to full-time employment, direct or via EOR</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastiangarnica"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -18,7 +19,7 @@ I designed the Redshift warehouse the BI team reports from. It brings roughly 10
 
 I also took the tooling that moves clients from Odoo 13/16 to 18 from a proof of concept to production use. Reruns are idempotent, and it has moved more than 10M records across about 200 tables so far.
 
-My backend work is in TypeScript: APIs and services with tRPC, Node.js, Next.js and DynamoDB. Right now I'm also doing the Machine Learning and Data Science (MLDS) postgraduate diploma at Universidad Nacional de Colombia.
+My backend work is in TypeScript: APIs and services with tRPC, Node.js, Next.js and DynamoDB. Right now I'm also doing the Machine Learning and Data Science (MLDS) diploma at Universidad Nacional de Colombia, whose credits count toward a master's there.
 
 My work code is private, so the repos here are mostly university and side projects.
 
@@ -55,7 +56,6 @@ My work code is private, so the repos here are mostly university and side projec
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/tRPC-2596BE?style=flat-square&logo=trpc&logoColor=white" alt="tRPC" />
   <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
 </p>
 
@@ -69,6 +69,8 @@ My work code is private, so the repos here are mostly university and side projec
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
+
+Rust, Spring Boot, RabbitMQ, MySQL, MongoDB and Nginx come from university and side projects (see AIMS above).
 
 ### 📜 Certifications
 
