@@ -2,7 +2,7 @@
 
 | Certificate | Issuer | Date | Verify | File |
 | --- | --- | --- | --- | --- |
-| Machine Learning and Data Science (MLDS), postgraduate diploma: 2 of 3 modules done | Universidad Nacional de Colombia | 2026 (in progress) | | [folder](./2026-unal-mlds) |
+| Machine Learning and Data Science (MLDS) diploma, 192 h, credits count toward UNAL graduate programs: 2 of 3 modules done | Universidad Nacional de Colombia | 2026 (in progress) | | [folder](./2026-unal-mlds) |
 | Good Clinical Practice | NIDA Clinical Trials Network | Jan 2024 (valid until Jan 2027) | | [PDF](./2024-nida-good-clinical-practice.pdf) |
 | AWS Academy Graduate: Introduction to Cloud | AWS Academy | 2023 | [Credly](https://www.credly.com/badges/013a0cbc-f3f2-4b49-855a-e7672a40267e) | |
 | Python for Everybody (Specialization, 5 courses) | University of Michigan · Coursera | Dec 2021 | [Coursera](https://coursera.org/verify/specialization/Q8QW7AX4A9X8) | [folder](./2021-coursera-python-for-everybody) |
