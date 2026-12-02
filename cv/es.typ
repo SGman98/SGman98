@@ -24,7 +24,7 @@
 
 #company("Integra IT", "Bogotá, Colombia · Remoto · 01/2024 – Actual", about: [Desarrolla software de estudios clínicos para farmacéuticas, CRO y centros de investigación (fundada en 2009)])
 
-#role("Ingeniero de Datos", "09/2025 – Actual")[
+#role("Ingeniero de Datos", "09/2025 – Actual", tag: [Ascenso])[
   #bullets(
     item("data", "backend")[#by-focus(
       [Llevé de prueba de concepto a producción las herramientas para migrar clientes de Odoo 13/16 a 18: diseñé su capa de transformaciones, la orquestación de ejecuciones y el manejo de errores. Cada ejecución guarda un mapa de lo creado, así que es idempotente y al repetirla solo agrega lo que falta. Han movido más de 10M de registros en unas 200 tablas.],
@@ -35,7 +35,7 @@
   )
 ]
 
-#role("Ingeniero de Datos y Backend", "03/2025 – 08/2025")[
+#role("Ingeniero de Datos y Backend", "03/2025 – 08/2025", tag: [Rol mixto datos/backend])[
   #bullets(
     item("data", hide: ("backend",))[Diseñé el data warehouse en Redshift para los reportes de BI y el ETL en Glue/PySpark que lo carga (Glue Workflows, cargas incrementales que hacen merge por llaves únicas y agregan solas las columnas nuevas de la fuente). Consolida unas 100 tablas de 17 bases Odoo (12 clientes) en un solo modelo, con un número similar de vistas para BI.],
     item("data")[#by-focus(
@@ -71,11 +71,11 @@
 ]
 
 #section("Educación")
-#entry("Diplomado en Machine Learning and Data Science (MLDS), 192 h", "Universidad Nacional de Colombia", "08/2026 – 12/2026 (en curso)", note: [Módulos: Análisis y Visualización de Datos (aprobado), Introducción al Machine Learning (aprobado), Big Data (en curso)])
+#entry("Diplomado en Machine Learning and Data Science (MLDS)", "Universidad Nacional de Colombia · homologable en sus maestrías", "08/2026 – 12/2026 (en curso)", note: [192 h · Módulos: Análisis de Datos y Machine Learning (aprobados), Big Data (en curso)])
 #entry("Ingeniería de Sistemas y Computación", "Universidad Nacional de Colombia", "Graduado en 2024")
 
 #section("Habilidades")
-#let data-row = ("Datos", [PySpark, AWS Glue, Redshift, S3, AppFlow, PostgreSQL, Pandas])
+#let data-row = ("Datos", [PySpark, AWS Glue, Glue Workflows, Redshift, S3, AppFlow, PostgreSQL, Pandas])
 #let backend-row = ("Backend", [Node.js, Next.js, tRPC, GraphQL, Lambda, DynamoDB, Odoo, Docker, SST, Git, Linux])
 #let lang-row = ("Lenguajes", [Python, SQL, TypeScript])
 #let spoken-row = ("Idiomas", [Español (nativo), inglés (profesional completo), japonés (profesional limitado), coreano (básico)])
