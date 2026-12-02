@@ -72,7 +72,7 @@
 ]
 
 #section("Education")
-#entry("Certificate Program in Machine Learning and Data Science (MLDS)", "Universidad Nacional de Colombia · credits transfer toward a master's there", "Aug 2026 – Dec 2026 (expected)", note: [192 h · Modules: Data Analysis, Machine Learning (completed), Big Data (in progress)])
+#entry("Certificate Program in Machine Learning and Data Science (MLDS)", "Universidad Nacional de Colombia · credits transfer toward a master’s there", "Aug 2026 – Dec 2026 (expected)", note: [192 h · Modules: Data Analysis, Machine Learning (completed), Big Data (in progress)])
 #entry("B.S. in Systems and Computing Engineering", "Universidad Nacional de Colombia", "Graduated 2024")
 
 #section("Skills")
