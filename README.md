@@ -1,5 +1,5 @@
 <h1 align="center">Sebastian Garnica</h1>
-<p align="center"><b>Data Engineer</b> · Systems & Computing Engineer · Bogotá, Colombia 🇨🇴</p>
+<p align="center"><b>Data & Backend Engineer</b> · Systems & Computing Engineer · Bogotá, Colombia 🇨🇴</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastiangarnica"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -51,7 +51,6 @@ My work code is private, so the repos here are mostly university and side projec
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=databricks&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/tRPC-2596BE?style=flat-square&logo=trpc&logoColor=white" alt="tRPC" />
