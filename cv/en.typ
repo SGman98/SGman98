@@ -16,8 +16,8 @@
 
 #section("Summary")
 #by-focus(
-  [Data engineer with 3 years in software, the last 2 in data engineering. I build the AWS data platform (Glue, PySpark, Redshift) our BI team reports from and the tooling we use to move clients between Odoo versions. Our product, a clinical trial platform, serves clients in several countries. On the backend I work with TypeScript, Node.js, tRPC and DynamoDB.],
-  data: [Data engineer with 3 years in software, the last 2 in data engineering. I build the AWS data platform (Glue, PySpark, Redshift) our BI team reports from and the tooling we use to move clients between Odoo versions. Our product, a clinical trial platform, serves clients in several countries.],
+  [Data engineer with 3 years in software, the last 2 in data engineering. I build the AWS data platform (Glue, PySpark, Redshift) that our BI team reports from, plus the tooling that migrates clients between Odoo versions. Our product, a clinical trial platform, serves clients in several countries. On the backend I work with TypeScript, Node.js, tRPC and DynamoDB.],
+  data: [Data engineer with 3 years in software, the last 2 in data engineering. I build the AWS data platform (Glue, PySpark, Redshift) that our BI team reports from, plus the tooling that migrates clients between Odoo versions. Our product, a clinical trial platform, serves clients in several countries.],
   backend: [Backend engineer with 3 years of experience who works close to the data. I've built APIs and services in TypeScript (tRPC, Node.js, Next.js, DynamoDB) and Python, and now design the integrations between a clinical trial platform, its ERP sources and its Redshift warehouse.],
 )
 
@@ -25,7 +25,7 @@
 
 #company("Integra IT", "Bogotá, Colombia · Remote · Jan 2024 – Present", about: [Builds clinical trial software for pharma sponsors, CROs and research sites (founded 2009)])
 
-#role("Data Engineer", "Sep 2025 – Present")[
+#role("Data Engineer", "Sep 2025 – Present", tag: [Promoted])[
   #bullets(
     item("data", "backend")[#by-focus(
       [Took the Odoo 13/16 → 18 migration tooling from proof of concept to production, designing its transformation layer, run orchestration and error handling. Each run keeps a map of the records it created, so reruns are idempotent and only add what's missing. It has moved more than 10M records across about 200 tables.],
@@ -36,7 +36,7 @@
   )
 ]
 
-#role("Data & Backend Engineer", "Mar 2025 – Aug 2025")[
+#role("Data & Backend Engineer", "Mar 2025 – Aug 2025", tag: [Split data/backend role])[
   #bullets(
     item("data", hide: ("backend",))[Designed the Redshift data warehouse the BI team reports from and the Glue/PySpark ETL framework that loads it (Glue Workflows, incremental loads that merge on unique keys and pick up new source columns automatically). It consolidates roughly 100 tables from 17 Odoo databases (12 clients) into one model, with a similar number of views on top for BI.],
     item("data")[#by-focus(
@@ -72,11 +72,11 @@
 ]
 
 #section("Education")
-#entry("Diploma in Machine Learning and Data Science (MLDS), 192 h", "Universidad Nacional de Colombia", "Aug 2026 – Dec 2026 (expected)", note: [Modules: Data Analysis and Visualization (completed), Introduction to Machine Learning (completed), Big Data (in progress)])
+#entry("Certificate Program in Machine Learning and Data Science (MLDS)", "Universidad Nacional de Colombia · credits transfer toward a master's there", "Aug 2026 – Dec 2026 (expected)", note: [192 h · Modules: Data Analysis, Machine Learning (completed), Big Data (in progress)])
 #entry("B.S. in Systems and Computing Engineering", "Universidad Nacional de Colombia", "Graduated 2024")
 
 #section("Skills")
-#let data-row = ("Data", [PySpark, AWS Glue, Redshift, S3, AppFlow, PostgreSQL, Pandas])
+#let data-row = ("Data", [PySpark, AWS Glue, Glue Workflows, Redshift, S3, AppFlow, PostgreSQL, Pandas])
 #let backend-row = ("Backend & tools", [Node.js, Next.js, tRPC, GraphQL, Lambda, DynamoDB, Odoo, Docker, SST, Git, Linux])
 #let lang-row = ("Languages", [Python, SQL, TypeScript])
 #let spoken-row = ("Spoken", [Spanish (native), English (full professional), Japanese (limited working), Korean (elementary)])

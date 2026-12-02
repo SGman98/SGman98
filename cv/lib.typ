@@ -91,10 +91,10 @@
   v(-3pt)
 }
 
-#let role(title, dates, body) = {
+#let role(title, dates, body, tag: none) = {
   grid(
     columns: (1fr, auto),
-    text(style: "italic")[#title], text(size: 8.5pt, fill: muted)[#dates],
+    [#text(style: "italic")[#title]#if tag != none [ #h(4pt) #text(size: 8.5pt, fill: muted)[#tag]]], text(size: 8.5pt, fill: muted)[#dates],
   )
   v(-2pt)
   body
@@ -103,6 +103,7 @@
 
 #let entry(title, org, dates, note: none) = grid(
   columns: (1fr, auto),
+  column-gutter: 8pt,
   row-gutter: 4pt,
   [*#title* #h(4pt) #text(fill: muted)[#org]], text(size: 8.5pt, fill: muted)[#dates],
   ..if note != none { (grid.cell(colspan: 2, text(size: 8.5pt, fill: muted)[#note]),) },
