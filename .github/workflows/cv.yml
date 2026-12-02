@@ -1,0 +1,57 @@
+name: CV
+
+on:
+  push:
+    branches: [main]
+    paths: ["cv/**", "Makefile", ".github/workflows/cv.yml"]
+  pull_request:
+    paths: ["cv/**", "Makefile", ".github/workflows/cv.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cv-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  TYPST_VERSION: "0.15.1"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Typst
+        run: |
+          mkdir -p "$HOME/.local/bin"
+          curl -fsSL "https://github.com/typst/typst/releases/download/v${TYPST_VERSION}/typst-x86_64-unknown-linux-musl.tar.xz" \
+            | tar -xJ --strip-components=1 -C "$HOME/.local/bin" typst-x86_64-unknown-linux-musl/typst
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      # The template panics if any build runs past one page, so this also fails on overflow.
+      - name: Build all CV versions
+        run: make all
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cv
+          path: |
+            cv/*.pdf
+            cv/out/*.pdf
+
+      # A fixed "cv" release keeps the README download links stable.
+      - name: Publish to the cv release
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notes="Built from ${GITHUB_SHA} on $(date -u +%Y-%m-%d)."
+          if gh release view cv >/dev/null 2>&1; then
+            gh release upload cv cv/*.pdf cv/out/*.pdf --clobber
+            gh release edit cv --notes "$notes"
+          else
+            gh release create cv cv/*.pdf cv/out/*.pdf --title "CV" --notes "$notes"
+          fi
