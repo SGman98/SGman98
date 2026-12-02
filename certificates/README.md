@@ -14,6 +14,6 @@ The Python for Everybody folder has the specialization certificate plus one for 
 
 1. Data Analysis and Visualization: 64 h, Aug to Sep 2026 · [PDF](./2026-unal-mlds/1-data-analysis-and-visualization.pdf)
 2. Introduction to Machine Learning: 64 h, Sep to Nov 2026 · [PDF](./2026-unal-mlds/2-introduction-to-machine-learning.pdf)
-3. Upcoming
+3. Big Data: 64 h, Nov to Dec 2026 (in progress)
 
 The ID number and verification code on the UNAL certificates are redacted on purpose.
