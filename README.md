@@ -1,10 +1,10 @@
 <h1 align="center">Sebastian Garnica</h1>
-<p align="center"><b>Data & Backend Engineer</b> · Systems & Computing Engineer · Bogotá, Colombia 🇨🇴</p>
+<p align="center"><b>Data & Backend Engineer</b> · Bogotá, Colombia 🇨🇴</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sebastiangarnica"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:bastiangarnica@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="./cv/Sebastian_Garnica_CV_EN.pdf"><img src="https://img.shields.io/badge/CV-English-2ea44f?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV (English)" /></a>
+  <a href="./cv/Sebastian_Garnica_CV_EN_nophoto.pdf"><img src="https://img.shields.io/badge/CV-English-2ea44f?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV (English)" /></a>
   <a href="./cv/Sebastian_Garnica_CV_ES.pdf"><img src="https://img.shields.io/badge/CV-Español-2ea44f?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV (Español)" /></a>
 </p>
 
