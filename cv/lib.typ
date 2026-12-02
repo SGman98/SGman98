@@ -80,11 +80,13 @@
 }
 
 // One employer, possibly several roles.
-#let company(name, place) = {
+#let company(name, place, about: none) = {
   v(2pt)
   grid(
     columns: (1fr, auto),
+    row-gutter: 4pt,
     text(weight: "bold", size: 10pt)[#name], text(size: 8.5pt, fill: muted)[#place],
+    ..if about != none { (grid.cell(colspan: 2, text(size: 8.5pt, fill: muted)[#about]),) },
   )
   v(-3pt)
 }
@@ -99,10 +101,11 @@
   v(3pt)
 }
 
-#let entry(title, org, dates) = grid(
+#let entry(title, org, dates, note: none) = grid(
   columns: (1fr, auto),
   row-gutter: 4pt,
   [*#title* #h(4pt) #text(fill: muted)[#org]], text(size: 8.5pt, fill: muted)[#dates],
+  ..if note != none { (grid.cell(colspan: 2, text(size: 8.5pt, fill: muted)[#note]),) },
 )
 
 #let skills(rows) = grid(
