@@ -19,7 +19,7 @@ I designed the Redshift warehouse the BI team reports from. It brings roughly 10
 
 I also took the tooling that moves clients from Odoo 13/16 to 18 from a proof of concept to production use. Reruns are idempotent, and it has moved more than 10M records across about 200 tables so far.
 
-My backend work is in TypeScript: APIs and services with tRPC, Node.js, Next.js and DynamoDB. Right now I'm also doing the Machine Learning and Data Science (MLDS) diploma at Universidad Nacional de Colombia, whose credits count toward a master's there.
+My backend work is in TypeScript: APIs and services with tRPC, Node.js, Next.js and DynamoDB. In December 2026 I finished the Machine Learning and Data Science (MLDS) diploma at Universidad Nacional de Colombia, whose credits count toward a master's there.
 
 My work code is private, so the repos here are mostly university and side projects.
 
@@ -74,6 +74,7 @@ Rust, Spring Boot, RabbitMQ, MySQL, MongoDB and Nginx come from university and s
 
 ### 📜 Certifications
 
+- **Machine Learning and Data Science (MLDS) diploma** · Universidad Nacional de Colombia (2026) · [certificates](./certificates/2026-unal-mlds)
 - **Good Clinical Practice** · NIDA Clinical Trials Network (2024)
 - **AWS Academy Graduate: Introduction to Cloud** · AWS Academy (2023) · [badge](https://www.credly.com/badges/013a0cbc-f3f2-4b49-855a-e7672a40267e)
 - **Python for Everybody** · University of Michigan (2021) · [verify](https://coursera.org/verify/specialization/Q8QW7AX4A9X8)

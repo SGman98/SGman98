@@ -71,7 +71,7 @@
 ]
 
 #section("Educación")
-#entry("Diplomado en Machine Learning and Data Science (MLDS)", "Universidad Nacional de Colombia · homologable en sus maestrías", "08/2026 – 12/2026 (en curso)", note: [192 h · Módulos: Análisis de Datos y Machine Learning (aprobados), Big Data (en curso)])
+#entry("Diplomado en Machine Learning and Data Science (MLDS)", "Universidad Nacional de Colombia · homologable en sus maestrías", "08/2026 – 12/2026", note: [192 h · Módulos: Análisis de Datos, Machine Learning, Big Data])
 #entry("Ingeniería de Sistemas y Computación", "Universidad Nacional de Colombia", "Graduado en 2024")
 
 #section("Habilidades")
